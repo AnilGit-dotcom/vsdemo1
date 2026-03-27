@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="vsdemo1.ApiService/vsdemo1.ApiService.csproj" />
+  <Project Path="vsdemo1.AppHost/vsdemo1.AppHost.csproj" />
+  <Project Path="vsdemo1.ServiceDefaults/vsdemo1.ServiceDefaults.csproj" />
+  <Project Path="vsdemo1.Web/vsdemo1.Web.csproj" />
+</Solution>
